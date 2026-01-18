@@ -1,0 +1,5 @@
+name: Gradient
+version: ${project.version}
+main: com.github.luythen.gradient.Gradient
+api-version: 1.21
+authors: [ Luythen ]
